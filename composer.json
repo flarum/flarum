@@ -42,14 +42,14 @@
     "config": {
         "audit": {
             "ignore": {
-                "GHSA-cxf4-7mrp-vvpr": "league/flysystem 1.x has no fixed release. Flarum 1 only passes paths it generates itself.",
-                "GHSA-2v85-79j8-g549": "nesbot/carbon 2.x has no fixed release. Flarum 1 does not call isoFormat() or translatedFormat().",
-                "GHSA-5m4p-gmwq-gpww": "nesbot/carbon 2.x has no fixed release. Flarum 1 does not call CarbonInterval::fromString().",
-                "GHSA-xv3h-4844-9h36": "PHP 7 only: no fixed laminas/laminas-diactoros release supports PHP 7. Flarum 1 only sets fixed header names.",
-                "GHSA-97jj-33gv-5xf9": "PHP 7.3 only: no fixed league/commonmark release supports PHP 7.3. Flarum 1 does not use league/commonmark.",
-                "GHSA-j8pm-gj4c-rq4x": "PHP 7.3 only: no fixed league/commonmark release supports PHP 7.3. Flarum 1 does not use league/commonmark.",
-                "GHSA-2q4p-g7hv-5rgv": "PHP 7.3 only: no fixed league/commonmark release supports PHP 7.3. Flarum 1 does not use league/commonmark.",
-                "GHSA-c2pc-g5qf-rfrf": "PHP 7.3 only: no fixed league/commonmark release supports PHP 7.3. Flarum 1 does not use league/commonmark."
+                "PKSA-w9tt-7782-78jx": "GHSA-cxf4-7mrp-vvpr: league/flysystem 1.x has no fixed release. Flarum 1 only passes paths it generates or that admins set.",
+                "PKSA-f7y1-63y2-26n7": "GHSA-2v85-79j8-g549: nesbot/carbon 2.x has no fixed release. Flarum 1 never passes user input as an isoFormat() or translatedFormat() format.",
+                "PKSA-4m8w-st5d-6d84": "GHSA-5m4p-gmwq-gpww: nesbot/carbon 2.x has no fixed release. Flarum 1 does not call CarbonInterval::fromString().",
+                "PKSA-yg4s-vh6g-jnyh": "GHSA-xv3h-4844-9h36: PHP 7 only: no fixed laminas/laminas-diactoros release supports PHP 7. Flarum 1 only sets fixed header names.",
+                "PKSA-m2dq-1fhr-29b1": "GHSA-97jj-33gv-5xf9: PHP 7.3 only: no fixed league/commonmark release supports PHP 7.3. Flarum 1 does not call league/commonmark.",
+                "PKSA-9q1p-3s19-bp1q": "GHSA-j8pm-gj4c-rq4x: PHP 7.3 only: no fixed league/commonmark release supports PHP 7.3. Flarum 1 does not call league/commonmark.",
+                "PKSA-t21r-vtr5-3mdz": "GHSA-2q4p-g7hv-5rgv: PHP 7.3 only: no fixed league/commonmark release supports PHP 7.3. Flarum 1 does not call league/commonmark.",
+                "PKSA-fndg-qryc-dyc9": "GHSA-c2pc-g5qf-rfrf: PHP 7.3 only: no fixed league/commonmark release supports PHP 7.3. Flarum 1 does not call league/commonmark."
             }
         },
         "preferred-install": "dist",
