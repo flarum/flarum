@@ -21,7 +21,7 @@
         "docs": "https://docs.flarum.org/"
     },
     "require": {
-        "flarum/core": "^1.8.19",
+        "flarum/core": "^1.8.23",
         "flarum/approval": "*",
         "flarum/bbcode": "*",
         "flarum/emoji": "*",
