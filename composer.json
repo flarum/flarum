@@ -21,7 +21,8 @@
         "docs": "https://docs.flarum.org/"
     },
     "require": {
-        "flarum/core": "^2.0.0",
+        "flarum/core": "^2.1.0",
+        "flarum/ai": "*",
         "flarum/audit": "*",
         "flarum/approval": "*",
         "flarum/bbcode": "*",
@@ -33,9 +34,11 @@
         "flarum/likes": "*",
         "flarum/lock": "*",
         "flarum/markdown": "*",
+        "flarum/mcp": "*",
         "flarum/mentions": "*",
         "flarum/messages": "*",
         "flarum/nicknames": "*",
+        "flarum/oauth-provider": "*",
         "flarum/realtime": "*",
         "flarum/statistics": "*",
         "flarum/sticky": "*",
