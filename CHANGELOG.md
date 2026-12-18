@@ -1,5 +1,16 @@
 # Changelog
 
+## [2.1.0](https://github.com/flarum/flarum/compare/v2.0.0...v2.1.0)
+
+### Added
+- AI extension
+- MCP extension
+- OAuth Provider extension
+
+### Changed
+- Updated constraints of core for v2.1.0
+- Replaced the broken README banner and screenshot with the 2.1 artwork
+
 ## [2.0.0](https://github.com/flarum/flarum/compare/v2.0.0-rc.8...v2.0.0)
 
 ### Added
