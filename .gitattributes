@@ -1,4 +1,5 @@
 .gitattributes export-ignore
 .gitmodules export-ignore
+.github export-ignore
 
 composer.lock -merge

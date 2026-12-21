@@ -1,5 +1,7 @@
 <p align="center">
-<a href="https://flarum.org/"><img src="https://flarum.org/images/flarum.svg"></a>
+
+[![Flarum 2.1: your forum, connected](https://raw.githubusercontent.com/flarum/flarum/2.x/.github/assets/flarum-2.1-banner.png)](https://flarum.org/)
+
 </p>
 
 <p align="center">
@@ -18,7 +20,7 @@
 
 * **Powerful and extensible.** Customize, extend, and integrate Flarum to suit your community. Flarum’s architecture is amazingly flexible, with a powerful Extension API.
 
-![screenshot](https://flarum.org/assets/flarum/home-screenshot.png)
+![Screenshot of a Flarum instance, showing multiple discussions and tags.](https://flarum.org/assets/img/home-screenshot-new.png)
 
 ## Installation
 
