@@ -21,7 +21,7 @@
         "docs": "https://docs.flarum.org/"
     },
     "require": {
-        "flarum/core": "^2.1.0",
+        "flarum/core": "^2.1.1",
         "flarum/ai": "*",
         "flarum/audit": "*",
         "flarum/approval": "*",
