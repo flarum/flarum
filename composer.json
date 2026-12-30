@@ -21,7 +21,7 @@
         "docs": "https://docs.flarum.org/"
     },
     "require": {
-        "flarum/core": "^1.8.23",
+        "flarum/core": "^1.8.24",
         "flarum/approval": "*",
         "flarum/bbcode": "*",
         "flarum/emoji": "*",
@@ -45,6 +45,11 @@
                 "PKSA-w9tt-7782-78jx": "GHSA-cxf4-7mrp-vvpr: league/flysystem 1.x has no fixed release. Flarum 1 only passes paths it generates or that admins set.",
                 "PKSA-f7y1-63y2-26n7": "GHSA-2v85-79j8-g549: nesbot/carbon 2.x has no fixed release. Flarum 1 never passes user input as an isoFormat() or translatedFormat() format.",
                 "PKSA-4m8w-st5d-6d84": "GHSA-5m4p-gmwq-gpww: nesbot/carbon 2.x has no fixed release. Flarum 1 does not call CarbonInterval::fromString().",
+                "PKSA-b3p7-s4gx-q5h5": "GHSA-5cvh-686p-h46c: nesbot/carbon 2.x has no fixed release. Flarum 1 does not parse localized dates or durations.",
+                "PKSA-nd2j-dhbc-377c": "GHSA-3hfg-7jjg-93f8: nesbot/carbon 2.x has no fixed release. Flarum 1 does not call CarbonInterval::createFromFormat().",
+                "PKSA-drj8-zmg7-q2hs": "GHSA-9h5m-6mj8-8r36: egulias/email-validator 2.x has no fixed release. Flarum 1 checks addresses with PHP's own filter, which refuses these.",
+                "PKSA-q5t3-8g8c-p7t9": "GHSA-gqww-hx7q-rvqm: egulias/email-validator 2.x has no fixed release. Flarum 1 checks addresses with PHP's own filter, which refuses these.",
+                "PKSA-vkg8-98zx-4wms": "GHSA-8fc8-4g95-gg3h: egulias/email-validator 2.x has no fixed release. Flarum 1.8.24 and later check addresses with PHP's own filter first.",
                 "PKSA-yg4s-vh6g-jnyh": "GHSA-xv3h-4844-9h36: PHP 7 only: no fixed laminas/laminas-diactoros release supports PHP 7. Flarum 1 only sets fixed header names.",
                 "PKSA-m2dq-1fhr-29b1": "GHSA-97jj-33gv-5xf9: PHP 7.3 only: no fixed league/commonmark release supports PHP 7.3. Flarum 1 does not call league/commonmark.",
                 "PKSA-9q1p-3s19-bp1q": "GHSA-j8pm-gj4c-rq4x: PHP 7.3 only: no fixed league/commonmark release supports PHP 7.3. Flarum 1 does not call league/commonmark.",
